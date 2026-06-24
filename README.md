@@ -1,6 +1,8 @@
-# SDL survey analysis (Stage-Aware TAM + AUM)
+# AUM Survey Analytics
 
 Python pipeline and static dashboard for a Qualtrics survey on **generative AI use across the software development lifecycle** (UCSC software engineering course context).
+
+**Repository:** https://github.com/scottyUX/aum-survey-analytics
 
 ## Repository layout
 
