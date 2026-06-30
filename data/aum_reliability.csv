@@ -1,7 +1,7 @@
 Stage,Prefix,Items,N,Cronbach_alpha
-plan,Planning,3,87,0.897
-design,Design,3,87,0.881
-implementation,Impl,3,87,0.695
-testing,Testing,3,87,0.854
-deployment,Deployment,3,87,0.9
-maintenance,Maintenance,3,87,0.938
+plan,Planning,3,62,0.781
+design,Design,3,62,0.728
+implementation,Impl,3,62,0.708
+testing,Testing,3,62,0.9
+deployment,Deployment,3,62,0.898
+maintenance,Maintenance,3,62,0.875

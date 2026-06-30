@@ -1,7 +1,7 @@
-Stage,corr
-plan,0.664830170871242
-design,0.566698435332476
-implementation,0.4589345361144376
-testing,0.6710493216540909
-deployment,0.6683324420931399
-maintenance,0.6067915307828876
+Stage,r,p,N
+plan,0.34,0.0069,62
+design,0.424,0.0006,62
+implementation,0.456,0.0002,62
+testing,0.521,0.0,62
+deployment,0.725,0.0,62
+maintenance,0.711,0.0,62
